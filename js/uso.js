@@ -1,0 +1,15 @@
+import { Peligro } from './Peligro.js';
+let meteorito = new Peligro('Meteorito', 8);
+let peligro1 = new Peligro('Prueba uno', 2);
+let peligro2 = new Peligro('Prueba dos', 5);
+let peligro3 = new Peligro('Prueba tres', 8);
+let peligro4 = new Peligro('Prueba cuatro', 10);
+console.log(meteorito);
+console.log(meteorito.toString());
+console.log(peligro1);
+console.log(peligro2);
+console.log(peligro3);
+console.log(peligro4);
+console.log(peligro2.toString());
+console.log(peligro3.toString());
+console.log(peligro4.toString());
